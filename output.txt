@@ -1,0 +1,10 @@
+=== Basic Sales Summary (by Product) ===
+ product  total_qty  revenue
+ Stapler         22   2640.0
+Notebook         35   2100.0
+  Marker         60   1500.0
+     Pen        133   1330.0
+
+=== Overall ===
+ rows  total_revenue
+   12         7570.0
